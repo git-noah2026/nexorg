@@ -1,0 +1,12 @@
+{
+  "name": "NEXORG by Andrerer",
+  "short_name": "NEXORG",
+  "description": "Persönliche Finanzplanung – Fixkosten, Budget, Sparziele und Kontostand-Prognose",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b1002",
+  "theme_color": "#451a03",
+  "lang": "de",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
